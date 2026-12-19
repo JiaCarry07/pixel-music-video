@@ -1,0 +1,19 @@
+__pycache__/
+*.pyc
+.DS_Store
+
+# per-song work directories created by new_project.sh
+*_MV/
+_lyrics/
+_work/
+fonts/
+project.json
+audio.json
+audio_env.npz
+audio_overview.png
+preview.mp4
+_sheet_*.png
+_lyr_*.png
+_grid.png
+_at_*.png
+_cover_preview_*.png
